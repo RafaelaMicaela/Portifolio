@@ -127,7 +127,7 @@ a.link-nav:hover {
         top: 100%;
         left: 0;
         right: 0;
-        background: rgba(13, 24, 33, 0.98);
+        background: rgba(20, 13, 33, 0.98);
         backdrop-filter: blur(10px);
         flex-direction: column;
         gap: 1rem;
