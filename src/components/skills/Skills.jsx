@@ -4,46 +4,34 @@ import python from './../../assets/svgs/python.svg'
 import javascript from './../../assets/svgs/javascript.svg'
 import typescript from './../../assets/svgs/typescript.svg'
 import vue from './../../assets/svgs/vue.svg'
-// import java from './../../assets/svgs/java.svg'
 import react from './../../assets/svgs/react.svg'
-// import redux from './../../assets/svgs/redux.svg'
-// import spring from './../../assets/svgs/spring.svg'
 import django from './../../assets/svgs/django.svg'
-// import bootstrap from './../../assets/svgs/bootstrap.svg'
 import postgres from './../../assets/svgs/postgres.svg'
 // import selenium from './../../assets/svgs/selenium.svg'
-import sqlserver from './../../assets/svgs/sql-server.svg'
 import html from './../../assets/svgs/html.svg'
 import css from './../../assets/svgs/css.svg'
-// import delphi from './../../assets/svgs/delphi.svg'
 import git from './../../assets/svgs/git.svg'
 import docker from './../../assets/svgs/docker.svg'
-import angular from './../../assets/svgs/angular.svg'
 import nextjs from './../../assets/svgs/nextjs.svg'
+import tailwind from './../../assets/svgs/tailwind.svg'
+import styledComponents from './../../assets/svgs/styled-components-1.svg'
 
 const logos = [
-    { icon: javascript, label: 'JavaScript' },
     { icon: typescript, label: 'TypeScript' },
-    { icon: python, label: 'Python' },
-    { icon: node, label: 'Node.js' },
+    { icon: javascript, label: 'JavaScript' },
     { icon: react, label: 'React' },
-    { icon: vue, label: 'Vue.js' },
-    { icon: angular, label: 'Angular' },
     { icon: nextjs, label: 'Next.js' },
-    // { icon: java, label: 'Java' },
-
-    // { icon: delphi, label: 'Delphi' },
-    { icon: sqlserver, label: 'SQL Server' },
+    { icon: node, label: 'Node.js' },
+    { icon: vue, label: 'Vue.js' },
+    { icon: tailwind, label: 'Tailwind CSS' },
+    { icon: styledComponents, label: 'Styled-Components' },
+    { icon: python, label: 'Python' },
     { icon: postgres, label: 'PostgreSQL' },
     { icon: django, label: 'Django' },
-    // { icon: spring, label: 'Spring' },
-    // { icon: redux, label: 'Redux' },
-    // { icon: bootstrap, label: 'Bootstrap' },
     { icon: html, label: 'HTML' },
     { icon: css, label: 'CSS' },
-    // { icon: selenium, label: 'Selenium' },
     { icon: git, label: 'Git' },
-    { icon: docker, label: 'Docker' },
+    // { icon: docker, label: 'Docker' },
 ]
 
 const Skills = () => {

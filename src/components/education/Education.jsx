@@ -1,4 +1,3 @@
-import React from "react"
 import './style.css'
 
 const Education = () => {
@@ -7,16 +6,16 @@ const Education = () => {
             institution: "IFRN",
             course: "ANALYSIS AND SYSTEMS DEVELOPMENT",
             type: "BACHELOR",
-            status: "in-progress",
-            icon: "fa-spinner"
-        },
-        {
-            institution: "UFRN",
-            course: "INFORMATICS FOR INTERNET",
-            type: "TECHNICAL",
             status: "completed",
-            icon: "fa-check"
+            icon: "fa-graduation-cap"
         },
+        // {
+        //     institution: "UFRN",
+        //     course: "INFORMATICS FOR INTERNET",
+        //     type: "TECHNICAL",
+        //     status: "completed",
+        //     icon: "fa-check"
+        // },
         // {
         //     institution: "UDEMY",
         //     course: "Modern Web Course with JavaScript 2022 + Projects",
